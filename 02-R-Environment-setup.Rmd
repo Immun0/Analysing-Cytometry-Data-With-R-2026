@@ -1,4 +1,4 @@
-# Chapter 2 - Setting up an `R` environment
+# Setting up an `R` environment {#chapter-2---setting-up-an-r-environment}
 
 ## What We're Building
 

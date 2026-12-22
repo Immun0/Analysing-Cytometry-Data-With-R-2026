@@ -1,4 +1,4 @@
-# Chapter 16 - Statistical Analysis and Publication Figures
+# Statistical Analysis and Publication Figures {#chapter-16---statistical-analysis-and-publication-figures}
 
 ## What You'll Learn
 

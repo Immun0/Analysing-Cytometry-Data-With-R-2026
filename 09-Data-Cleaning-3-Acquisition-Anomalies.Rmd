@@ -1,4 +1,4 @@
-# Chapter 9 - Removing Acquisition Anomalies
+# Removing Acquisition Anomalies {#chapter-9---removing-acquisition-anomalies}
 
 ## What You'll Learn
 

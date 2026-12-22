@@ -1,4 +1,4 @@
-# Chapter 14 - Dimensionality Reduction (UMAP and tSNE)
+# Dimensionality Reduction (UMAP and tSNE) {#chapter-14---dimensionality-reduction-umap-and-tsne}
 
 ## What You'll Learn
 

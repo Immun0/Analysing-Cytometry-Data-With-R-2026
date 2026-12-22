@@ -1,4 +1,4 @@
-# Chapter 8 - Cleaning Channel Names with Premessa
+# Cleaning Channel Names with Premessa {#chapter-8---cleaning-channel-names-with-premessa}
 
 ## What You'll Learn
 

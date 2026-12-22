@@ -1,4 +1,4 @@
-# Chapter 7 - Gating Data
+# Gating Data {#chapter-7---gating-data}
 
 ## The Essentials {.essentials}
 

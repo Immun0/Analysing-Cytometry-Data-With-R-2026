@@ -1,4 +1,4 @@
-# Chapter 3 - Packages
+# Packages {#chapter-3---packages}
 
 ## What Are Packages?
 

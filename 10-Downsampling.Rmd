@@ -1,4 +1,4 @@
-# Chapter 10 - Downsampling
+# Downsampling {#chapter-10---downsampling}
 
 ## What You'll Learn
 

@@ -15,6 +15,12 @@ description: |
   This is a complete introduction to analysing cytometry data with R, starting with how to set up an RStudio environment working through to producing journal quality figures
 biblio-style: apalike
 csl: chicago-fullnote-bibliography.csl
+# Core Principles site bar. The path is relative to CytometryInR/ on the site.
+header-includes:
+  - |
+    ```{=html}
+    <script defer src="../js/sitebar.js" data-section="r-analysis"></script>
+    ```
 ---
 
 ```{r setup, include=FALSE}

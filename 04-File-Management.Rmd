@@ -1,4 +1,4 @@
-# Chapter 4 - File Management and Data Access
+# File Management and Data Access {#chapter-4---file-management-and-data-access}
 
 ## What We're Building
 

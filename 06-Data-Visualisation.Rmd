@@ -1,4 +1,4 @@
-# Chapter 6 - Visualising Cytometry Data
+# Visualising Cytometry Data {#chapter-6---visualising-cytometry-data}
 
 ## What You'll Learn
 
