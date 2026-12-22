@@ -39,6 +39,8 @@ install.packages("devtools")
 
 ### Step 2: Install All Required Packages
 
+**On a Mac, install XQuartz first.** It's a free download from [xquartz.org](https://www.xquartz.org). `flowCut`, which we cover in the Deeper Dive of Chapter 9, won't load without it.
+
 Copy and run this entire code block - it installs everything we'll need for cytometry analysis:
 
 ```{r install-all-packages, eval=FALSE}
