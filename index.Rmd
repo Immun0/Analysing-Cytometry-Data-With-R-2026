@@ -15,12 +15,6 @@ description: |
   This is a complete introduction to analysing cytometry data with R, starting with how to set up an RStudio environment working through to producing journal quality figures
 biblio-style: apalike
 csl: chicago-fullnote-bibliography.csl
-# Core Principles site bar. The path is relative to CytometryInR/ on the site.
-header-includes:
-  - |
-    ```{=html}
-    <script defer src="../js/sitebar.js" data-section="r-analysis"></script>
-    ```
 ---
 
 ```{r setup, include=FALSE}
@@ -31,6 +25,19 @@ options(knitr.duplicate.label = "allow")
 # fallback scripts cannot drift out of step with what the book says. Wrapped in try()
 # because a failure to build the backups must never take the book down with it.
 try(source(here::here("Scripts", "make_backup_scripts.R")), silent = TRUE)
+```
+
+```{r site-bar, echo=FALSE}
+# Core Principles site bar, added to the head of every page. The path is relative to
+# CytometryInR/ on the site. It goes in this way because the build drops a
+# header-includes line in the YAML above.
+htmltools::attachDependencies(
+  htmltools::tagList(),
+  htmltools::htmlDependency(
+    "core-principles-site-bar", "1.0", src = c(href = "../js"),
+    head = '<script defer src="../js/sitebar.js" data-section="r-analysis"></script>'
+  )
+)
 ```
 
 # Preface and Notes {-}
